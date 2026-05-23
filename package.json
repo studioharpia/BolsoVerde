@@ -43,7 +43,7 @@
     "date-fns": "^4.1.0",
     "dotenv": "^16.4.7",
     "eslint-plugin-react": "^7.37.5",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "html-to-image": "^1.11.13",
     "resend": "^4.1.2",
     "lucide-react": "^0.564.0",
